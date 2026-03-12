@@ -1,0 +1,6 @@
+dash>=4.0.0
+dash-bootstrap-components>=2.0.4
+plotly>=6.6.0
+numpy>=2.0.0
+# matplotlib is only needed for the CLI script (process_radar_data.py)
+matplotlib>=3.7.0

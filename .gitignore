@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+
+# Data files (large binary)
+*.r4
+
+# Generated outputs (from CLI script)
+wind_profiles_*.png
+power_spectrum.png
+UVW_*.ascii
+fft_verification.png
+Figure_1.png
+
+# Misc
+*.zip
+*.doc
+
+# IDE / tools
+.claude/
+.github/
